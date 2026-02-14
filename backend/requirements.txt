@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-chroma
+chromadb
+numpy<2
+python-dotenv
+sqlalchemy
+pydantic
+pypdf
+docx2txt
+sentence-transformers
+fastembed
